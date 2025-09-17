@@ -10,6 +10,11 @@ No frameworks. No nonsense. Just pure vanilla web magic 🍦✨.
 
 ---
 
+## 🔗 Live Demo  
+👉 [Click here to try it out now!](https://weather-app-krsh.netlify.app/) 🎉  
+
+---
+
 ## 🧩 Features
 - 🔍 Search weather by city name  
 - 🌡️ Real-time temperature, humidity, and conditions  
